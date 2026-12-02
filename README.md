@@ -2,10 +2,6 @@
 
 Case report for FINA 6431 (Northeastern University, D'Amore-McKim School of Business). The report builds a separate hurdle rate for each of Marriott's three divisions instead of using one company-wide rate, using 1987 data.
 
-**Report:** [Marriott_Case_Report.pdf](Marriott_Case_Report.pdf) ([Word version](Marriott_Case_Report.docx))  
-**Excel model:** [Marriott_WACC_Model.xlsx](Marriott_WACC_Model.xlsx) has live formulas for every step (inputs, comparables, divisional WACC, single-rate comparison and a sensitivity sheet with a row you can overwrite).  
-**Code:** [wacc.py](wacc.py) (Python) and [wacc.m](wacc.m) (MATLAB) reproduce every rate in the report from the inputs. [figures_standalone.py](figures_standalone.py) draws the extra figures below (one file, no other script needed).
-
 ## Result
 
 | | Asset beta | Target debt / value | Cost of equity | Pre-tax cost of debt | WACC (hurdle rate) |
@@ -19,15 +15,11 @@ A single 11.39% rate would be 2.16 points too high for lodging and 1.61 points t
 
 ## Extra figures
 
-![NPV profiles](figures/npv_profile_single_vs_divisional.png)
+Three figures are included in the figures folder.
 
 A single 11.39% rate rejects a good hotel project and accepts a bad restaurant project. The two projects are stylised (level annuities sized to the stated IRRs) to show the mechanism; the hurdle rates come from the model.
 
-![Lodging WACC heatmap](figures/lodging_wacc_tax_leverage_heatmap.png)
-
 Lodging WACC across tax rates and target leverage. The tax shield on 74% debt is what pulls the rate down to 9.23%.
-
-![Contract services weighting](figures/contract_services_weighting.png)
 
 Contract services has no public comparable, so its rate depends on how its beta is backed out of Marriott's.
 
