@@ -1,16 +1,3 @@
-## Projects
-
-| Project | What it does | Tools |
-|---|---|---|
-| [Marriott: The Cost of Capital](marriott-cost-of-capital/) | Builds a separate hurdle rate for each Marriott division (lodging 9.2%, restaurants 13.0%, contract services 12.7%) and shows what one company-wide rate would get wrong | Python, MATLAB, Excel |
-
-More projects are added as I finish them.
-
-## About me
-
-I am looking for Summer 2027 internships in quantitative strategies, market risk, derivatives and equity research.
-
-- LinkedIn: [linkedin.com/in/isha-uday-patel-847791329](https://www.linkedin.com/in/isha-uday-patel-847791329)
 # Marriott Corporation: The Cost of Capital
 
 Case report for FINA 6431 (Northeastern University, D'Amore-McKim School of Business). The report builds a separate hurdle rate for each of Marriott's three divisions instead of using one company-wide rate, using 1987 data.
@@ -61,25 +48,3 @@ Contract services has no public comparable, so its asset beta is backed out of M
 - Restaurants and contract services use the 1-year Treasury (6.90%) with the 8.47% premium over T-bills, to match their shorter asset lives.
 - Contract services weights: 1987 sales (base case), with operating profit and identifiable assets as checks.
 - Debt beta is assumed to be zero.
-
-## Run it
-
-```
-python wacc.py
-```
-
-or in MATLAB, with `wacc.m` in the current folder:
-
-```
-wacc
-```
-
-To redraw the figures: `python figures_standalone.py` (needs `matplotlib` and `numpy`).
-
-The Python version needs nothing beyond the standard library and the MATLAB version needs no toolboxes. The script prints the base case, the contract services weighting check (Table 8) and the sensitivity rows that depend only on these inputs. Operating profit weights give 13.57% here against 13.58% in the report because the report rounds the weights.
-
-The revenue-weighted beta row and the two market risk premium window rows of the report's sensitivity table are not in the script or the Excel model, because they need data that is not reproduced here.
-
-## Data
-
-All figures come from the case exhibits. The case text and exhibits are not included in this repository.
